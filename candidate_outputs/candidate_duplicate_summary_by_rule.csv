@@ -1,0 +1,4 @@
+DUPLICATE_RULE,duplicate_candidate_records,duplicate_groups,average_records_per_duplicate_group
+RULE_1_BIOGRAPHIC_PLUS_PHONE,246,123,2.0
+RULE_2_BIOGRAPHIC_SAME_LOCATION,560,280,2.0
+RULE_3_BIOGRAPHIC_PLUS_DOCUMENT,90,45,2.0

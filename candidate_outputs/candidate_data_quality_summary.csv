@@ -1,0 +1,7 @@
+data_quality_issue,affected_records_all_statuses,affected_active_records
+Missing first or last name,248,236
+Dummy name — digits in first or last name (e.g. Person 1234),113,106
+Missing date of birth,121,114
+Missing or invalid gender,171,161
+Missing both phone numbers after cleaning,1729,1643
+Missing document number or fewer than 6 digits,893,842
